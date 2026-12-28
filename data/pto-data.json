@@ -183,8 +183,9 @@
       "used": 80
     },
     "2026-12-02": {
-      "used": 0
+      "used": 0,
+      "beginningBalanceOverride": 218.69
     }
   },
-  "savedAt": "2026-12-28T21:55:55.174Z"
+  "savedAt": "2026-12-28T21:56:24.247Z"
 }
